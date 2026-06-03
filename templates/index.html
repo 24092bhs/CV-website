@@ -1,10 +1,23 @@
-{% extends "layout.html" %}
-
-{% block body %}
-    <h1>Names</h1>
-    <br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+    <title>Eileen Coupe</title>
+</head>
+<body>
+    <section class="hero-image">
+        <h1 class="hero-text">
+            insert text here!
+        </h1>
+    </section>
+    <!-- page header -->
+     <section class="page-header">
+    <h1>About Me Page</h1>
+    </section>
     {% for name in names %}
-        <h1>Hello {{ name }}!</h1>
+        <p>Hello {{ name }}!</p>
     {% endfor %}
-
-{% endblock %}
+</body>
+</html>

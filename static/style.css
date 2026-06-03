@@ -1,3 +1,25 @@
 html{
-    background-color: blue;
+    background-color: rgb(244, 245, 247);
+}
+
+.hero-image{
+    background-image:url("./images/images.png");
+    height: 352px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-text{
+    position: absolute;
+    text-align: center;
+    top: 200px;
+    width: 100%;
+    font-size: 4rem;
+}
+
+.page-header{
+    background-color: rgb(68, 111, 148);
+    text-align: center;
+    font-size: 1rem;
 }
